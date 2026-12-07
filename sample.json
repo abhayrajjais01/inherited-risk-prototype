@@ -1,0 +1,28 @@
+{
+  "description": "Convenience sample: 5 widely used packages in each of 4 ecosystems (PyPI, npm, Cargo, Maven), at the version deps.dev marks as default. Chosen only to exercise the pipeline; it is not a representative sample and supports no ecosystem-wide conclusions.",
+  "packages": [
+    {"system": "pypi", "name": "requests"},
+    {"system": "pypi", "name": "flask"},
+    {"system": "pypi", "name": "django"},
+    {"system": "pypi", "name": "fastapi"},
+    {"system": "pypi", "name": "scrapy"},
+
+    {"system": "npm", "name": "express"},
+    {"system": "npm", "name": "axios"},
+    {"system": "npm", "name": "eslint"},
+    {"system": "npm", "name": "webpack"},
+    {"system": "npm", "name": "mongoose"},
+
+    {"system": "cargo", "name": "serde_json"},
+    {"system": "cargo", "name": "tokio"},
+    {"system": "cargo", "name": "reqwest"},
+    {"system": "cargo", "name": "clap"},
+    {"system": "cargo", "name": "actix-web"},
+
+    {"system": "maven", "name": "com.google.guava:guava"},
+    {"system": "maven", "name": "com.fasterxml.jackson.core:jackson-databind"},
+    {"system": "maven", "name": "org.springframework:spring-core"},
+    {"system": "maven", "name": "org.apache.logging.log4j:log4j-core"},
+    {"system": "maven", "name": "org.apache.httpcomponents.client5:httpclient5"}
+  ]
+}

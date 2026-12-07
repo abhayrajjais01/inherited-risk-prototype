@@ -1,0 +1,2578 @@
+{
+ "check_failures": {
+  "Binary-Artifacts": {
+   "All": {
+    "evaluated": 331,
+    "failing": 5,
+    "rate": 0.015105740181268883
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 1,
+    "rate": 0.008928571428571428
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 1,
+    "rate": 0.1
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 1,
+    "rate": 0.0196078431372549
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 2,
+    "rate": 0.012658227848101266
+   }
+  },
+  "Branch-Protection": {
+   "All": {
+    "evaluated": 238,
+    "failing": 212,
+    "rate": 0.8907563025210085
+   },
+   "Cargo": {
+    "evaluated": 70,
+    "failing": 65,
+    "rate": 0.9285714285714286
+   },
+   "Maven": {
+    "evaluated": 4,
+    "failing": 3,
+    "rate": 0.75
+   },
+   "PyPI": {
+    "evaluated": 35,
+    "failing": 30,
+    "rate": 0.8571428571428571
+   },
+   "npm": {
+    "evaluated": 129,
+    "failing": 114,
+    "rate": 0.8837209302325582
+   }
+  },
+  "CI-Tests": {
+   "All": {
+    "evaluated": 39,
+    "failing": 10,
+    "rate": 0.2564102564102564
+   },
+   "Cargo": {
+    "evaluated": 2,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Maven": {
+    "evaluated": 3,
+    "failing": 1,
+    "rate": 0.3333333333333333
+   },
+   "PyPI": {
+    "evaluated": 7,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "npm": {
+    "evaluated": 27,
+    "failing": 9,
+    "rate": 0.3333333333333333
+   }
+  },
+  "CII-Best-Practices": {
+   "All": {
+    "evaluated": 331,
+    "failing": 322,
+    "rate": 0.972809667673716
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 112,
+    "rate": 1.0
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 10,
+    "rate": 1.0
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 44,
+    "rate": 0.8627450980392157
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 156,
+    "rate": 0.9873417721518988
+   }
+  },
+  "Code-Review": {
+   "All": {
+    "evaluated": 331,
+    "failing": 219,
+    "rate": 0.6616314199395771
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 68,
+    "rate": 0.6071428571428571
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 8,
+    "rate": 0.8
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 21,
+    "rate": 0.4117647058823529
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 122,
+    "rate": 0.7721518987341772
+   }
+  },
+  "Contributors": {
+   "All": {
+    "evaluated": 39,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Cargo": {
+    "evaluated": 2,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Maven": {
+    "evaluated": 3,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 7,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "npm": {
+    "evaluated": 27,
+    "failing": 0,
+    "rate": 0.0
+   }
+  },
+  "Dangerous-Workflow": {
+   "All": {
+    "evaluated": 277,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Cargo": {
+    "evaluated": 99,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 50,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "npm": {
+    "evaluated": 118,
+    "failing": 0,
+    "rate": 0.0
+   }
+  },
+  "Dependency-Update-Tool": {
+   "All": {
+    "evaluated": 41,
+    "failing": 3,
+    "rate": 0.07317073170731707
+   },
+   "Cargo": {
+    "evaluated": 2,
+    "failing": 1,
+    "rate": 0.5
+   },
+   "Maven": {
+    "evaluated": 3,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 8,
+    "failing": 1,
+    "rate": 0.125
+   },
+   "npm": {
+    "evaluated": 28,
+    "failing": 1,
+    "rate": 0.03571428571428571
+   }
+  },
+  "Fuzzing": {
+   "All": {
+    "evaluated": 331,
+    "failing": 262,
+    "rate": 0.7915407854984894
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 79,
+    "rate": 0.7053571428571429
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 4,
+    "rate": 0.4
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 24,
+    "rate": 0.47058823529411764
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 155,
+    "rate": 0.9810126582278481
+   }
+  },
+  "License": {
+   "All": {
+    "evaluated": 331,
+    "failing": 12,
+    "rate": 0.03625377643504532
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 9,
+    "rate": 0.08035714285714286
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 3,
+    "rate": 0.0189873417721519
+   }
+  },
+  "Maintained": {
+   "All": {
+    "evaluated": 331,
+    "failing": 169,
+    "rate": 0.5105740181268882
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 53,
+    "rate": 0.4732142857142857
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 1,
+    "rate": 0.1
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 8,
+    "rate": 0.1568627450980392
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 107,
+    "rate": 0.6772151898734177
+   }
+  },
+  "Packaging": {
+   "All": {
+    "evaluated": 62,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Cargo": {
+    "evaluated": 9,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "Maven": {
+    "evaluated": 5,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 33,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "npm": {
+    "evaluated": 15,
+    "failing": 0,
+    "rate": 0.0
+   }
+  },
+  "Pinned-Dependencies": {
+   "All": {
+    "evaluated": 277,
+    "failing": 189,
+    "rate": 0.6823104693140795
+   },
+   "Cargo": {
+    "evaluated": 99,
+    "failing": 85,
+    "rate": 0.8585858585858586
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 2,
+    "rate": 0.2
+   },
+   "PyPI": {
+    "evaluated": 50,
+    "failing": 25,
+    "rate": 0.5
+   },
+   "npm": {
+    "evaluated": 118,
+    "failing": 77,
+    "rate": 0.652542372881356
+   }
+  },
+  "SAST": {
+   "All": {
+    "evaluated": 325,
+    "failing": 262,
+    "rate": 0.8061538461538461
+   },
+   "Cargo": {
+    "evaluated": 111,
+    "failing": 106,
+    "rate": 0.954954954954955
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 8,
+    "rate": 0.8
+   },
+   "PyPI": {
+    "evaluated": 50,
+    "failing": 33,
+    "rate": 0.66
+   },
+   "npm": {
+    "evaluated": 154,
+    "failing": 115,
+    "rate": 0.7467532467532467
+   }
+  },
+  "Security-Policy": {
+   "All": {
+    "evaluated": 331,
+    "failing": 158,
+    "rate": 0.4773413897280967
+   },
+   "Cargo": {
+    "evaluated": 112,
+    "failing": 76,
+    "rate": 0.6785714285714286
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 1,
+    "rate": 0.1
+   },
+   "PyPI": {
+    "evaluated": 51,
+    "failing": 16,
+    "rate": 0.3137254901960784
+   },
+   "npm": {
+    "evaluated": 158,
+    "failing": 65,
+    "rate": 0.41139240506329117
+   }
+  },
+  "Signed-Releases": {
+   "All": {
+    "evaluated": 20,
+    "failing": 9,
+    "rate": 0.45
+   },
+   "Cargo": {
+    "evaluated": 2,
+    "failing": 2,
+    "rate": 1.0
+   },
+   "PyPI": {
+    "evaluated": 16,
+    "failing": 7,
+    "rate": 0.4375
+   },
+   "npm": {
+    "evaluated": 2,
+    "failing": 0,
+    "rate": 0.0
+   }
+  },
+  "Token-Permissions": {
+   "All": {
+    "evaluated": 277,
+    "failing": 158,
+    "rate": 0.5703971119133574
+   },
+   "Cargo": {
+    "evaluated": 99,
+    "failing": 64,
+    "rate": 0.6464646464646465
+   },
+   "Maven": {
+    "evaluated": 10,
+    "failing": 4,
+    "rate": 0.4
+   },
+   "PyPI": {
+    "evaluated": 50,
+    "failing": 21,
+    "rate": 0.42
+   },
+   "npm": {
+    "evaluated": 118,
+    "failing": 69,
+    "rate": 0.5847457627118644
+   }
+  },
+  "Vulnerabilities": {
+   "All": {
+    "evaluated": 42,
+    "failing": 8,
+    "rate": 0.19047619047619047
+   },
+   "Cargo": {
+    "evaluated": 3,
+    "failing": 1,
+    "rate": 0.3333333333333333
+   },
+   "Maven": {
+    "evaluated": 3,
+    "failing": 0,
+    "rate": 0.0
+   },
+   "PyPI": {
+    "evaluated": 8,
+    "failing": 1,
+    "rate": 0.125
+   },
+   "npm": {
+    "evaluated": 28,
+    "failing": 6,
+    "rate": 0.21428571428571427
+   }
+  }
+ },
+ "coverage": {
+  "Cargo": {
+   "no repo link": 2,
+   "repo not scored": 49,
+   "scored": 197
+  },
+  "Maven": {
+   "no repo link": 6,
+   "repo not scored": 2,
+   "scored": 9
+  },
+  "PyPI": {
+   "no repo link": 1,
+   "repo not scored": 13,
+   "scored": 49
+  },
+  "npm": {
+   "repo not scored": 48,
+   "scored": 178
+  }
+ },
+ "depth": {
+  "direct": {
+   "low": 31,
+   "pairs": 214,
+   "scored": 163,
+   "vulnerable": 3
+  },
+  "transitive": {
+   "low": 119,
+   "pairs": 470,
+   "scored": 379,
+   "vulnerable": 3
+  }
+ },
+ "hidden_risk": {
+  "all_with_low_dep": 7,
+  "all_with_vulnerable_dep": 4,
+  "roots": 20,
+  "well_scored": 9,
+  "well_scored_with_either": 4,
+  "well_scored_with_low_dep": 3,
+  "well_scored_with_vulnerable_dep": 2
+ },
+ "repo_counts": {
+  "All": 331,
+  "Cargo": 112,
+  "Maven": 10,
+  "PyPI": 51,
+  "npm": 158
+ },
+ "roots": [
+  {
+   "dependencies": 4,
+   "distinct_vulns": 0,
+   "ecosystem": "PyPI",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 4,
+   "low": 0,
+   "low_direct": 0,
+   "name": "requests",
+   "root": "pypi/requests@2.34.2",
+   "score": 7.7,
+   "scored": 4,
+   "transitive": 0,
+   "version": "2.34.2",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 6,
+   "distinct_vulns": 0,
+   "ecosystem": "PyPI",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 6,
+   "low": 0,
+   "low_direct": 0,
+   "name": "flask",
+   "root": "pypi/flask@3.1.3",
+   "score": 7.1,
+   "scored": 3,
+   "transitive": 0,
+   "version": "3.1.3",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 2,
+   "distinct_vulns": 0,
+   "ecosystem": "PyPI",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 2,
+   "low": 0,
+   "low_direct": 0,
+   "name": "django",
+   "root": "pypi/django@5.2.19",
+   "score": 6.5,
+   "scored": 2,
+   "transitive": 0,
+   "version": "5.2.19",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 10,
+   "distinct_vulns": 0,
+   "ecosystem": "PyPI",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 10,
+   "low": 0,
+   "low_direct": 0,
+   "name": "fastapi",
+   "root": "pypi/fastapi@0.162.4",
+   "score": null,
+   "scored": 7,
+   "transitive": 3,
+   "version": "0.162.4",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 47,
+   "distinct_vulns": 30,
+   "ecosystem": "PyPI",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 47,
+   "low": 0,
+   "low_direct": 0,
+   "name": "scrapy",
+   "root": "pypi/scrapy@2.20.0",
+   "score": 7.1,
+   "scored": 39,
+   "transitive": 23,
+   "version": "2.20.0",
+   "vulnerable": 1
+  },
+  {
+   "dependencies": 67,
+   "distinct_vulns": 0,
+   "ecosystem": "npm",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 67,
+   "low": 20,
+   "low_direct": 6,
+   "name": "express",
+   "root": "npm/express@5.3.0",
+   "score": 8.9,
+   "scored": 52,
+   "transitive": 39,
+   "version": "5.3.0",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 29,
+   "distinct_vulns": 0,
+   "ecosystem": "npm",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 29,
+   "low": 14,
+   "low_direct": 2,
+   "name": "axios",
+   "root": "npm/axios@1.21.1",
+   "score": 7.4,
+   "scored": 20,
+   "transitive": 25,
+   "version": "1.21.1",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 76,
+   "distinct_vulns": 5,
+   "ecosystem": "npm",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 76,
+   "low": 33,
+   "low_direct": 12,
+   "name": "eslint",
+   "root": "npm/eslint@10.14.0",
+   "score": 6.6,
+   "scored": 52,
+   "transitive": 46,
+   "version": "10.14.0",
+   "vulnerable": 2
+  },
+  {
+   "dependencies": 62,
+   "distinct_vulns": 1,
+   "ecosystem": "npm",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 62,
+   "low": 31,
+   "low_direct": 5,
+   "name": "webpack",
+   "root": "npm/webpack@5.112.2",
+   "score": 7.1,
+   "scored": 56,
+   "transitive": 45,
+   "version": "5.112.2",
+   "vulnerable": 1
+  },
+  {
+   "dependencies": 18,
+   "distinct_vulns": 0,
+   "ecosystem": "npm",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 18,
+   "low": 4,
+   "low_direct": 1,
+   "name": "mongoose",
+   "root": "npm/mongoose@9.12.1",
+   "score": 6.9,
+   "scored": 15,
+   "transitive": 11,
+   "version": "9.12.1",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 10,
+   "distinct_vulns": 0,
+   "ecosystem": "Cargo",
+   "first_party": 0,
+   "graph_source": "Cargo.lock",
+   "inherited": 10,
+   "low": 0,
+   "low_direct": 0,
+   "name": "serde_json",
+   "root": "cargo/serde_json@1.0.157",
+   "score": 6.5,
+   "scored": 8,
+   "transitive": 5,
+   "version": "1.0.157",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 1,
+   "distinct_vulns": 0,
+   "ecosystem": "Cargo",
+   "first_party": 0,
+   "graph_source": "Cargo.lock",
+   "inherited": 1,
+   "low": 0,
+   "low_direct": 0,
+   "name": "tokio",
+   "root": "cargo/tokio@1.54.1",
+   "score": 6.7,
+   "scored": 1,
+   "transitive": 0,
+   "version": "1.54.1",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 171,
+   "distinct_vulns": 0,
+   "ecosystem": "Cargo",
+   "first_party": 0,
+   "graph_source": "Cargo.lock",
+   "inherited": 171,
+   "low": 23,
+   "low_direct": 1,
+   "name": "reqwest",
+   "root": "cargo/reqwest@0.13.5",
+   "score": 5,
+   "scored": 132,
+   "transitive": 141,
+   "version": "0.13.5",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 14,
+   "distinct_vulns": 0,
+   "ecosystem": "Cargo",
+   "first_party": 2,
+   "graph_source": "Cargo.lock",
+   "inherited": 12,
+   "low": 0,
+   "low_direct": 0,
+   "name": "clap",
+   "root": "cargo/clap@4.6.10",
+   "score": 6.6,
+   "scored": 9,
+   "transitive": 12,
+   "version": "4.6.10",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 154,
+   "distinct_vulns": 2,
+   "ecosystem": "Cargo",
+   "first_party": 3,
+   "graph_source": "Cargo.lock",
+   "inherited": 151,
+   "low": 25,
+   "low_direct": 4,
+   "name": "actix-web",
+   "root": "cargo/actix-web@4.21.0",
+   "score": 6.7,
+   "scored": 132,
+   "transitive": 118,
+   "version": "4.21.0",
+   "vulnerable": 2
+  },
+  {
+   "dependencies": 5,
+   "distinct_vulns": 0,
+   "ecosystem": "Maven",
+   "first_party": 2,
+   "graph_source": "deps.dev",
+   "inherited": 3,
+   "low": 0,
+   "low_direct": 0,
+   "name": "com.google.guava:guava",
+   "root": "maven/com.google.guava:guava@33.8.0-jre",
+   "score": 8.8,
+   "scored": 3,
+   "transitive": 0,
+   "version": "33.8.0-jre",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 2,
+   "distinct_vulns": 0,
+   "ecosystem": "Maven",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 2,
+   "low": 0,
+   "low_direct": 0,
+   "name": "com.fasterxml.jackson.core:jackson-databind",
+   "root": "maven/com.fasterxml.jackson.core:jackson-databind@2.23.0",
+   "score": 7.9,
+   "scored": 2,
+   "transitive": 0,
+   "version": "2.23.0",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 2,
+   "distinct_vulns": 0,
+   "ecosystem": "Maven",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 2,
+   "low": 0,
+   "low_direct": 0,
+   "name": "org.springframework:spring-core",
+   "root": "maven/org.springframework:spring-core@7.0.10",
+   "score": 6.2,
+   "scored": 1,
+   "transitive": 0,
+   "version": "7.0.10",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 9,
+   "distinct_vulns": 0,
+   "ecosystem": "Maven",
+   "first_party": 1,
+   "graph_source": "deps.dev",
+   "inherited": 8,
+   "low": 0,
+   "low_direct": 0,
+   "name": "org.apache.logging.log4j:log4j-core",
+   "root": "maven/org.apache.logging.log4j:log4j-core@2.25.5",
+   "score": 8.3,
+   "scored": 4,
+   "transitive": 2,
+   "version": "2.25.5",
+   "vulnerable": 0
+  },
+  {
+   "dependencies": 3,
+   "distinct_vulns": 0,
+   "ecosystem": "Maven",
+   "first_party": 0,
+   "graph_source": "deps.dev",
+   "inherited": 3,
+   "low": 0,
+   "low_direct": 0,
+   "name": "org.apache.httpcomponents.client5:httpclient5",
+   "root": "maven/org.apache.httpcomponents.client5:httpclient5@5.6.5",
+   "score": null,
+   "scored": 0,
+   "transitive": 0,
+   "version": "5.6.5",
+   "vulnerable": 0
+  }
+ ],
+ "shared_weak_points": [
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/debug@4.4.3"
+   ],
+   "repo": "github.com/debug-js/debug",
+   "roots": 3,
+   "roots_at_risk": 3,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/scopeguard@1.2.0"
+   ],
+   "repo": "github.com/bluss/scopeguard",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/shlex@2.0.1"
+   ],
+   "repo": "github.com/comex/rust-shlex",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/fast-deep-equal@3.1.3"
+   ],
+   "repo": "github.com/epoberezkin/fast-deep-equal",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/json-schema-traverse@0.4.1",
+    "npm/json-schema-traverse@1.0.0"
+   ],
+   "repo": "github.com/epoberezkin/json-schema-traverse",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/mime@0.3.18"
+   ],
+   "repo": "github.com/hyperium/mime",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/equivalent@1.0.3"
+   ],
+   "repo": "github.com/indexmap-rs/equivalent",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/has-symbols@1.1.0"
+   ],
+   "repo": "github.com/inspect-js/has-symbols",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/hasown@2.0.4"
+   ],
+   "repo": "github.com/inspect-js/hasown",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/get-intrinsic@1.3.1"
+   ],
+   "repo": "github.com/ljharb/get-intrinsic",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/gopd@1.2.0"
+   ],
+   "repo": "github.com/ljharb/gopd",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/punycode@2.3.1"
+   ],
+   "repo": "github.com/mathiasbynens/punycode.js",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/synstructure@0.14.0"
+   ],
+   "repo": "github.com/mystor/synstructure",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/r-efi@7.2.0"
+   ],
+   "repo": "github.com/r-efi/r-efi",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/cfg-if@1.0.5"
+   ],
+   "repo": "github.com/rust-lang/cfg-if",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/chacha20@0.10.2"
+   ],
+   "repo": "github.com/rustcrypto/stream-ciphers",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/simdutf8@0.1.5"
+   ],
+   "repo": "github.com/rusticstuff/simdutf8",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/fnv@1.0.7"
+   ],
+   "repo": "github.com/servo/rust-fnv",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/stable_deref_trait@1.2.1"
+   ],
+   "repo": "github.com/storyyeller/stable_deref_trait",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/core_detect@1.0.0"
+   ],
+   "repo": "github.com/thomcc/core_detect",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/generator-function@2.0.1"
+   ],
+   "repo": "github.com/timothygu/generator-function",
+   "roots": 2,
+   "roots_at_risk": 2,
+   "score": 3.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/h2@0.3.27",
+    "cargo/h2@0.4.21"
+   ],
+   "repo": "github.com/hyperium/h2",
+   "roots": 2,
+   "roots_at_risk": 1,
+   "score": 6.2,
+   "vulns": [
+    "GHSA-q83h-524g-xf6h"
+   ]
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/acorn-jsx@5.3.2"
+   ],
+   "repo": "github.com/acornjs/acorn-jsx",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/ajv-formats@3.0.1"
+   ],
+   "repo": "github.com/ajv-validator/ajv-formats",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/picocolors@1.1.1"
+   ],
+   "repo": "github.com/alexeyraspopov/picocolors",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/asynckit@0.4.0"
+   ],
+   "repo": "github.com/alexindigo/asynckit",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/same-file@1.0.6"
+   ],
+   "repo": "github.com/burntsushi/same-file",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/supports-color@8.1.1"
+   ],
+   "repo": "github.com/chalk/supports-color",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/safer-buffer@2.1.2"
+   ],
+   "repo": "github.com/chalker/safer-buffer",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/escape-html@1.0.3"
+   ],
+   "repo": "github.com/component/escape-html",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/toidentifier@1.0.1"
+   ],
+   "repo": "github.com/component/toidentifier",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/sift@17.1.4"
+   ],
+   "repo": "github.com/crcn/sift.js",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/depd@2.0.0"
+   ],
+   "repo": "github.com/dougwilson/nodejs-depd",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/alloc-no-stdlib@3.0.0",
+    "cargo/alloc-stdlib@0.3.0"
+   ],
+   "repo": "github.com/dropbox/rust-alloc-no-stdlib",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/ajv-keywords@5.1.0"
+   ],
+   "repo": "github.com/epoberezkin/ajv-keywords",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/fast-json-stable-stringify@2.1.0"
+   ],
+   "repo": "github.com/epoberezkin/fast-json-stable-stringify",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/es-set-tostringtag@2.1.0"
+   ],
+   "repo": "github.com/es-shims/es-set-tostringtag",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/esquery@1.7.0"
+   ],
+   "repo": "github.com/estools/esquery",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/esrecurse@4.3.0"
+   ],
+   "repo": "github.com/estools/esrecurse",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/estraverse@5.3.0"
+   ],
+   "repo": "github.com/estools/estraverse",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/esutils@2.0.3"
+   ],
+   "repo": "github.com/estools/esutils",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/source-map-support@0.5.21"
+   ],
+   "repo": "github.com/evanw/node-source-map-support",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/combined-stream@1.0.8"
+   ],
+   "repo": "github.com/felixge/node-combined-stream",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/delayed-stream@1.0.0"
+   ],
+   "repo": "github.com/felixge/node-delayed-stream",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/@xtuc/ieee754@1.2.0"
+   ],
+   "repo": "github.com/feross/ieee754",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/require-from-string@2.0.2"
+   ],
+   "repo": "github.com/floatdrop/require-from-string",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/uri-js@4.4.1"
+   ],
+   "repo": "github.com/garycourt/uri-js",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/levn@0.4.1"
+   ],
+   "repo": "github.com/gkz/levn",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/optionator@0.9.4"
+   ],
+   "repo": "github.com/gkz/optionator",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/prelude-ls@1.2.1"
+   ],
+   "repo": "github.com/gkz/prelude-ls",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/type-check@0.4.0"
+   ],
+   "repo": "github.com/gkz/type-check",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/events@3.3.0"
+   ],
+   "repo": "github.com/gozala/events",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/merge-stream@2.0.0"
+   ],
+   "repo": "github.com/grncdr/merge-stream",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/has-tostringtag@1.0.2"
+   ],
+   "repo": "github.com/inspect-js/has-tostringtag",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/inherits@2.0.4"
+   ],
+   "repo": "github.com/isaacs/inherits",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/minimatch@10.2.6"
+   ],
+   "repo": "github.com/isaacs/minimatch",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 6.1,
+   "vulns": [
+    "CVE-2026-118764",
+    "CVE-2026-140006"
+   ]
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/once@1.4.0"
+   ],
+   "repo": "github.com/isaacs/once",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/derive_more-impl@2.1.1",
+    "cargo/derive_more@2.1.1"
+   ],
+   "repo": "github.com/jeltef/derive_more",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/imurmurhash@0.1.4"
+   ],
+   "repo": "github.com/jensyt/imurmurhash-js",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/num-conv@0.2.2"
+   ],
+   "repo": "github.com/jhpratt/num-conv",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/jni-macros@0.22.4",
+    "cargo/jni@0.22.4"
+   ],
+   "repo": "github.com/jni-rs/jni-rs",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/ee-first@1.1.1"
+   ],
+   "repo": "github.com/jonathanong/ee-first",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/is-extglob@2.1.1"
+   ],
+   "repo": "github.com/jonschlinkert/is-extglob",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/word-wrap@1.2.5"
+   ],
+   "repo": "github.com/jonschlinkert/word-wrap",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/@jridgewell/resolve-uri@3.1.2"
+   ],
+   "repo": "github.com/jridgewell/resolve-uri",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/ignore@5.3.2"
+   ],
+   "repo": "github.com/kaelzhang/node-ignore",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/cfg_aliases@0.2.2"
+   ],
+   "repo": "github.com/katharostech/cfg_aliases",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/shebang-command@2.0.0"
+   ],
+   "repo": "github.com/kevva/shebang-command",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.1,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/security-framework-sys@2.17.0",
+    "cargo/security-framework@3.7.0"
+   ],
+   "repo": "github.com/kornelski/rust-security-framework",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/ipnet@2.12.3"
+   ],
+   "repo": "github.com/krisprice/ipnet",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/errno@0.3.15"
+   ],
+   "repo": "github.com/lambda-fairy/rust-errno",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/buffer-from@1.1.2"
+   ],
+   "repo": "github.com/linusu/buffer-from",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/side-channel@1.1.1"
+   ],
+   "repo": "github.com/ljharb/side-channel",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/escalade@3.2.0"
+   ],
+   "repo": "github.com/lukeed/escalade",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/memory-pager@1.5.0"
+   ],
+   "repo": "github.com/mafintosh/memory-pager",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/sparse-bitfield@3.0.3"
+   ],
+   "repo": "github.com/mafintosh/sparse-bitfield",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/is-glob@4.0.3"
+   ],
+   "repo": "github.com/micromatch/is-glob",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/cross-spawn@7.0.6"
+   ],
+   "repo": "github.com/moxystudio/node-cross-spawn",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": [
+    "CVE-2026-137197",
+    "CVE-2026-137198",
+    "CVE-2026-137199"
+   ]
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/wrappy@1.0.2"
+   ],
+   "repo": "github.com/npm/wrappy",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/typenum@1.20.1"
+   ],
+   "repo": "github.com/paholg/typenum",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/httpdate@1.0.3"
+   ],
+   "repo": "github.com/pyfisch/httpdate",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/language-tags@0.3.2"
+   ],
+   "repo": "github.com/pyfisch/rust-language-tags",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/proxy-from-env@2.1.0"
+   ],
+   "repo": "github.com/rob--w/proxy-from-env",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/convert_case@0.10.0"
+   ],
+   "repo": "github.com/rutrum/convert-case",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/chrome-trace-event@1.0.4"
+   ],
+   "repo": "github.com/samccone/chrome-trace-event",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/json-stable-stringify-without-jsonify@1.0.1"
+   ],
+   "repo": "github.com/samn/json-stable-stringify",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 1.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/try-lock@0.2.5"
+   ],
+   "repo": "github.com/seanmonstar/try-lock",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/want@0.3.2"
+   ],
+   "repo": "github.com/seanmonstar/want",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/cookie@0.16.2"
+   ],
+   "repo": "github.com/sergiobenitez/cookie-rs",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": null,
+   "vulns": [
+    "CVE-2026-140014"
+   ]
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/version_check@0.9.5"
+   ],
+   "repo": "github.com/sergiobenitez/version_check",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/escape-string-regexp@4.0.0"
+   ],
+   "repo": "github.com/sindresorhus/escape-string-regexp",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/find-up@5.0.0"
+   ],
+   "repo": "github.com/sindresorhus/find-up",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/has-flag@4.0.0"
+   ],
+   "repo": "github.com/sindresorhus/has-flag",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/locate-path@6.0.0"
+   ],
+   "repo": "github.com/sindresorhus/locate-path",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/merge-descriptors@2.0.0"
+   ],
+   "repo": "github.com/sindresorhus/merge-descriptors",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.4,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/p-limit@3.1.0"
+   ],
+   "repo": "github.com/sindresorhus/p-limit",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/p-locate@5.0.0"
+   ],
+   "repo": "github.com/sindresorhus/p-locate",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/path-exists@4.0.0"
+   ],
+   "repo": "github.com/sindresorhus/path-exists",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/path-key@3.1.1"
+   ],
+   "repo": "github.com/sindresorhus/path-key",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/shebang-regex@3.0.0"
+   ],
+   "repo": "github.com/sindresorhus/shebang-regex",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/yocto-queue@0.1.0"
+   ],
+   "repo": "github.com/sindresorhus/yocto-queue",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.5,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/schannel@0.1.30"
+   ],
+   "repo": "github.com/steffengy/schannel-rs",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.7,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/unpipe@1.0.0"
+   ],
+   "repo": "github.com/stream-utils/unpipe",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/terser@5.51.2"
+   ],
+   "repo": "github.com/terser/terser",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 5.4,
+   "vulns": [
+    "CVE-2026-140012"
+   ]
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/deep-is@0.1.4"
+   ],
+   "repo": "github.com/thlorenz/deep-is",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 1.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/agent-base@6.0.2"
+   ],
+   "repo": "github.com/tootallnate/node-agent-base",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 1.6,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/https-proxy-agent@5.0.1"
+   ],
+   "repo": "github.com/tootallnate/node-https-proxy-agent",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "PyPI"
+   ],
+   "packages": [
+    "pypi/filelock@4.2.10"
+   ],
+   "repo": "github.com/tox-dev/filelock",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 8.6,
+   "vulns": [
+    "CVE-2026-144333",
+    "CVE-2026-144334",
+    "CVE-2026-144335",
+    "CVE-2026-144336",
+    "CVE-2026-144338",
+    "CVE-2026-144339",
+    "CVE-2026-144340",
+    "CVE-2026-144342",
+    "CVE-2026-144349",
+    "CVE-2026-144350",
+    "CVE-2026-144351",
+    "CVE-2026-144352",
+    "CVE-2026-144353",
+    "CVE-2026-144381",
+    "CVE-2026-144382",
+    "CVE-2026-144383",
+    "CVE-2026-144384",
+    "CVE-2026-144385",
+    "CVE-2026-144386",
+    "CVE-2026-144387",
+    "CVE-2026-144388",
+    "CVE-2026-144389",
+    "CVE-2026-144391",
+    "CVE-2026-144392",
+    "CVE-2026-144393",
+    "CVE-2026-144394",
+    "CVE-2026-144395",
+    "CVE-2026-144403",
+    "CVE-2026-144404",
+    "CVE-2026-144405"
+   ]
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/unicode-xid@0.2.6"
+   ],
+   "repo": "github.com/unicode-rs/unicode-xid",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/bytes@3.1.2"
+   ],
+   "repo": "github.com/visionmedia/bytes.js",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.8,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/cookie-signature@1.2.2"
+   ],
+   "repo": "github.com/visionmedia/node-cookie-signature",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.3,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/signal-hook-registry@1.4.9"
+   ],
+   "repo": "github.com/vorner/signal-hook",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "Cargo"
+   ],
+   "packages": [
+    "cargo/fs_extra@1.3.0"
+   ],
+   "repo": "github.com/webdesus/fs_extra",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 2.9,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/setprototypeof@1.2.0"
+   ],
+   "repo": "github.com/wesleytodd/setprototypeof",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 3.2,
+   "vulns": []
+  },
+  {
+   "ecosystems": [
+    "npm"
+   ],
+   "packages": [
+    "npm/@webassemblyjs/ast@1.14.1",
+    "npm/@webassemblyjs/floating-point-hex-parser@1.13.2",
+    "npm/@webassemblyjs/helper-api-error@1.13.2",
+    "npm/@webassemblyjs/helper-buffer@1.14.1",
+    "npm/@webassemblyjs/helper-numbers@1.13.2",
+    "npm/@webassemblyjs/helper-wasm-bytecode@1.13.2",
+    "npm/@webassemblyjs/helper-wasm-section@1.14.1",
+    "npm/@webassemblyjs/ieee754@1.13.2",
+    "npm/@webassemblyjs/leb128@1.13.2",
+    "npm/@webassemblyjs/utf8@1.13.2",
+    "npm/@webassemblyjs/wasm-edit@1.14.1",
+    "npm/@webassemblyjs/wasm-gen@1.14.1",
+    "npm/@webassemblyjs/wasm-opt@1.14.1",
+    "npm/@webassemblyjs/wasm-parser@1.14.1",
+    "npm/@webassemblyjs/wast-printer@1.14.1"
+   ],
+   "repo": "github.com/xtuc/webassemblyjs",
+   "roots": 1,
+   "roots_at_risk": 1,
+   "score": 1.7,
+   "vulns": []
+  }
+ ],
+ "skipped_roots": [],
+ "stale_scorecards": [
+  [
+   "github.com/apache/logging-log4j2",
+   "2024-04-22"
+  ],
+  [
+   "github.com/bitflags/bitflags",
+   "2025-01-27"
+  ],
+  [
+   "github.com/dcodeio/long.js",
+   "2022-08-15"
+  ],
+  [
+   "github.com/glyph/automat",
+   "2022-08-15"
+  ],
+  [
+   "github.com/pillarjs/encodeurl",
+   "2025-12-01"
+  ],
+  [
+   "gitlab.com/kornelski/dunce",
+   "2023-11-20"
+  ]
+ ],
+ "threshold_sensitivity": [
+  {
+   "repos_below": 50,
+   "scored_repos": 316,
+   "threshold": 3.0,
+   "well_scored": 9,
+   "well_scored_with_low_dep": 3
+  },
+  {
+   "repos_below": 110,
+   "scored_repos": 316,
+   "threshold": 4.0,
+   "well_scored": 9,
+   "well_scored_with_low_dep": 3
+  },
+  {
+   "repos_below": 162,
+   "scored_repos": 316,
+   "threshold": 5.0,
+   "well_scored": 9,
+   "well_scored_with_low_dep": 5
+  },
+  {
+   "repos_below": 221,
+   "scored_repos": 316,
+   "threshold": 6.0,
+   "well_scored": 9,
+   "well_scored_with_low_dep": 7
+  }
+ ],
+ "vulnerable_pairs": [
+  {
+   "depth": 1,
+   "package": "cargo/cookie@0.16.2",
+   "root": "cargo/actix-web@4.21.0",
+   "vulns": [
+    "CVE-2026-140014"
+   ]
+  },
+  {
+   "depth": 2,
+   "package": "cargo/h2@0.3.27",
+   "root": "cargo/actix-web@4.21.0",
+   "vulns": [
+    "GHSA-q83h-524g-xf6h"
+   ]
+  },
+  {
+   "depth": 1,
+   "package": "npm/cross-spawn@7.0.6",
+   "root": "npm/eslint@10.14.0",
+   "vulns": [
+    "CVE-2026-137197",
+    "CVE-2026-137198",
+    "CVE-2026-137199"
+   ]
+  },
+  {
+   "depth": 1,
+   "package": "npm/minimatch@10.2.6",
+   "root": "npm/eslint@10.14.0",
+   "vulns": [
+    "CVE-2026-118764",
+    "CVE-2026-140006"
+   ]
+  },
+  {
+   "depth": 2,
+   "package": "npm/terser@5.51.2",
+   "root": "npm/webpack@5.112.2",
+   "vulns": [
+    "CVE-2026-140012"
+   ]
+  },
+  {
+   "depth": 2,
+   "package": "pypi/filelock@4.2.10",
+   "root": "pypi/scrapy@2.20.0",
+   "vulns": [
+    "CVE-2026-144333",
+    "CVE-2026-144334",
+    "CVE-2026-144335",
+    "CVE-2026-144336",
+    "CVE-2026-144338",
+    "CVE-2026-144339",
+    "CVE-2026-144340",
+    "CVE-2026-144342",
+    "CVE-2026-144349",
+    "CVE-2026-144350",
+    "CVE-2026-144351",
+    "CVE-2026-144352",
+    "CVE-2026-144353",
+    "CVE-2026-144381",
+    "CVE-2026-144382",
+    "CVE-2026-144383",
+    "CVE-2026-144384",
+    "CVE-2026-144385",
+    "CVE-2026-144386",
+    "CVE-2026-144387",
+    "CVE-2026-144388",
+    "CVE-2026-144389",
+    "CVE-2026-144391",
+    "CVE-2026-144392",
+    "CVE-2026-144393",
+    "CVE-2026-144394",
+    "CVE-2026-144395",
+    "CVE-2026-144403",
+    "CVE-2026-144404",
+    "CVE-2026-144405"
+   ]
+  }
+ ]
+}
