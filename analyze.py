@@ -400,8 +400,8 @@ def render(data, low=LOW_DEP, top=12):
           f"| {pct(c.get('no repo link', 0), n)} |")
     w("")
     w(f"**Stale scores.** {len(stale)} of {repo_counts.get('All', 0)} scored repos have a "
-      "Scorecard result more than a year old (the repo has dropped out of the weekly scan): "
-      + ", ".join(f"{r} ({d})" for r, d in stale) + ".\n")
+      "Scorecard result more than a year old (the repo has dropped out of the weekly scan)"
+      + (": " + ", ".join(f"{r} ({d})" for r, d in stale) if stale else "") + ".\n")
     w(f"Root packages skipped because no dependency graph was available: "
       f"{', '.join(skipped) if skipped else 'none'}.")
     if walked_back:

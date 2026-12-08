@@ -1,0 +1,133 @@
+[
+ {
+  "root": "pypi/requests@2.34.2",
+  "syft_packages": 5,
+  "kept": 5,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "pypi/flask@3.1.3",
+  "syft_packages": 7,
+  "kept": 7,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "pypi/django@5.2.19",
+  "syft_packages": 3,
+  "kept": 3,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "pypi/fastapi@0.162.4",
+  "syft_packages": 11,
+  "kept": 11,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "pypi/scrapy@2.20.0",
+  "syft_packages": 49,
+  "kept": 49,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "npm/express@5.3.0",
+  "syft_packages": 65,
+  "kept": 65,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "npm/axios@1.21.1",
+  "syft_packages": 27,
+  "kept": 27,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "npm/eslint@10.14.0",
+  "syft_packages": 79,
+  "kept": 79,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "npm/webpack@5.112.2",
+  "syft_packages": 63,
+  "kept": 63,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "npm/mongoose@9.12.1",
+  "syft_packages": 19,
+  "kept": 19,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "cargo/serde_json@1.0.157",
+  "syft_packages": 11,
+  "kept": 11,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "cargo/tokio@1.54.1",
+  "syft_packages": 2,
+  "kept": 2,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "cargo/reqwest@0.13.5",
+  "syft_packages": 172,
+  "kept": 172,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "cargo/clap@4.6.10",
+  "syft_packages": 15,
+  "kept": 15,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "cargo/actix-web@4.21.0",
+  "syft_packages": 155,
+  "kept": 155,
+  "dropped_test_scope": 0,
+  "dropped_unreachable": 0
+ },
+ {
+  "root": "maven/com.google.guava:guava@33.8.0-jre",
+  "syft_packages": 9,
+  "kept": 6,
+  "dropped_test_scope": 2,
+  "dropped_unreachable": 1
+ },
+ {
+  "root": "maven/com.fasterxml.jackson.core:jackson-databind@2.23.0",
+  "syft_packages": 1261,
+  "kept": 7,
+  "dropped_test_scope": 384,
+  "dropped_unreachable": 870
+ },
+ {
+  "root": "maven/org.springframework:spring-core@7.0.10",
+  "error": "syft did not finish within 20 minutes"
+ },
+ {
+  "root": "maven/org.apache.logging.log4j:log4j-core@2.25.5",
+  "error": "syft did not finish within 20 minutes"
+ },
+ {
+  "root": "maven/org.apache.httpcomponents.client5:httpclient5@5.6.5",
+  "error": "syft did not finish within 20 minutes"
+ }
+]
