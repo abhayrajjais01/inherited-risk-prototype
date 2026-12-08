@@ -281,6 +281,5 @@ gantt
 5.  **Final Presentation:** For the BEAR community.
 
 ### Stretch Goals
-1.  **Scheduled reruns:** A GitHub Actions workflow that repeats the collection, so changes can be tracked.
-2.  **More ecosystems:** Add Go modules.
-3.  **"Where help is needed" page:** A simple view of the most shared weak points.
+1.  **More ecosystems:** Add Go modules.
+2.  **"Where help is needed" page:** A simple view of the most shared weak points.
