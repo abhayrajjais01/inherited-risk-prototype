@@ -57,20 +57,20 @@ The three questions to answer:
 graph TD
     subgraph SG1 [Choose]
         CRIT[Criticality Score]
-        SAMPLE[Agreed package sample]
+        SAMPLE[Agreed sample]
     end
 
     subgraph SG2 [Collect and Link]
         SYFT[Syft SBOMs]
-        CARD[Scorecard results]
-        OSV[OSV vulnerabilities]
+        CARD[Scorecard data]
+        OSV[OSV data]
         GUAC[GUAC graph]
     end
 
     subgraph SG3 [Deliver]
-        ANSWERS[Answers to the three questions]
+        ANSWERS[Three answers]
         DATA[Public dataset]
-        REPORT[Report and user guide]
+        REPORT["Report & guide"]
     end
 
     CRIT --> SAMPLE
