@@ -184,9 +184,8 @@ These map onto the mentorship's weeks 1 to 8:
 
 - **Sampling with Criticality Score** instead of a hand-picked list, stratified by ecosystem,
   with a fixed target platform and interpreter version for every install.
-- **SBOMs from real project lockfiles** (the sampled projects' own `package-lock.json`,
-  `Cargo.lock`, `poetry.lock` and so on) rather than probe installs, and a real Maven build
-  for Java.
+- **SBOMs from fresh installs**, as now, with the install date recorded: a library's own
+  lockfile is normally ignored when someone installs it. Java needs a real Maven build.
 - **Fresher Scorecard data in GUAC:** load the Scorecard API's results as documents, and use
   GUAC's Scorecard certifier only for repos the API has not scored, within a GitHub API budget.
 - **Ask the three questions as GUAC GraphQL queries** directly, scoped per SBOM, and keep

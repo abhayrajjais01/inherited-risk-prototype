@@ -24,11 +24,13 @@ Before applying, I built a [small prototype](README.md) of this pipeline on 20 p
 
 *   **Prototype of this project:** Collected dependency trees, Scorecard results and known vulnerabilities, once through public APIs and once through Syft and GUAC, and compared the two.
 *   **Security fixes in Hyperledger Cacti:** Added input validation to a transaction handler ([#4287](https://github.com/hyperledger-cacti/cacti/pull/4287)) and stopped admin endpoints from leaking stack traces ([#4300](https://github.com/hyperledger-cacti/cacti/pull/4300)).
-*   **Go and Python contributions:** 14 merged pull requests in [Velero](https://github.com/velero-io/velero) and 2 in [GreedyBear](https://github.com/GreedyBear-Project/GreedyBear), among more than 70 merged pull requests across open source projects.
+*   **Go and Python contributions:** 15 merged pull requests in [Velero](https://github.com/velero-io/velero) and 2 in [GreedyBear](https://github.com/GreedyBear-Project/GreedyBear), among more than 70 merged pull requests across open source projects.
 
 ### Gaps I Found
-The prototype is too small to say anything about a whole ecosystem, but it showed where the hard parts are:
+The prototype is too small to say anything about a whole ecosystem, but it showed where the hard parts are. The first two matter most, because the results come out wrong without any error:
 
+*   **GUAC merges every SBOM into one graph:** Asked what `tokio` depends on, the merged graph gave 24 packages. Tokio's own SBOM lists one.
+*   **Maven Central blocks Syft:** It answered some of Syft's requests with a notice, which Syft saved as if it were package data. The affected Java packages then appeared to have no dependencies.
 *   **The score cut-off changes the answer:** With "low" meaning under 4 out of 10, 3 of 9 well-scored packages depended on something low. Under 6, it was 7 of 9.
 *   **Old data raises false alarms:** Three dependencies flagged as vulnerable had already been fixed in a fresh install.
 *   **Missing scores:** About 1 in 5 dependency repositories had no public Scorecard result. Some only looked unscored because of capital letters in the repository name.
@@ -39,7 +41,7 @@ The prototype is too small to say anything about a whole ecosystem, but it showe
 
 ## 2. Understanding the Problem: Inherited Risk
 
-[OpenSSF Scorecard](https://github.com/ossf/scorecard) measures a project's own security practices. A project can score well and still depend on packages that are poorly maintained or have known vulnerabilities. Earlier research has looked at scores and vulnerabilities for npm and PyPI packages. This project builds on it by looking at whole dependency trees in more ecosystems.
+[OpenSSF Scorecard](https://github.com/ossf/scorecard) measures a project's own security practices. A project can score well and still depend on packages that are poorly maintained or have known vulnerabilities. Earlier research, such as [Zahan et al.](https://arxiv.org/abs/2210.14884), has looked at scores and vulnerabilities for npm and PyPI packages. This project builds on it by looking at whole dependency trees in more ecosystems.
 
 The three questions to answer:
 
@@ -94,7 +96,7 @@ Every number in the dataset and report will say where it came from, when it was 
 *   **Repeatable:** Record the exact package versions, operating system and language versions.
 
 ### 4.2 Collecting and Linking
-*   **SBOMs:** Run Syft on a fresh install of each package. For Java, use a real Maven build.
+*   **SBOMs:** Run Syft on a fresh install of each package, because that is what a new user gets. A library's own lockfile is normally ignored when someone installs it. Versions change over time, so record the install date. For Java, use a real Maven build.
 *   **Scores:** Use published Scorecard results first, and run Scorecard only where none exists.
 *   **Vulnerabilities:** Use OSV, so only publicly known issues are included.
 *   **Linking:** Load everything into GUAC with a lasting database. Read each package's dependencies from its own SBOM, because GUAC merges all SBOMs into one graph.
@@ -118,7 +120,7 @@ Every number in the dataset and report will say where it came from, when it was 
 
 ## 6. 12-Week Implementation Plan
 
-Dates assume week 1 starts on 18 January 2027, which puts the project's week 6 checkpoint on 26 February.
+Dates assume week 1 starts on 18 January 2027, which puts the project's week 6 checkpoint on 26 February and the end of week 12 on 9 April.
 
 ```mermaid
 gantt
@@ -129,6 +131,7 @@ gantt
     section Phase 1 Setup and Sample
     Tools and earlier research       :p1, 2027-01-18, 14d
     Agree the sample                 :p2, 2027-02-01, 14d
+    Trial collection                 :p2b, 2027-02-01, 14d
 
     section Phase 2 Collect
     SBOMs, scores and vulnerabilities :p3, 2027-02-15, 14d
@@ -139,17 +142,21 @@ gantt
     section Phase 4 Analyse and Deliver
     Analyse patterns                 :p5, 2027-03-15, 14d
     Publish the dataset              :p6, 2027-03-29, 7d
-    Report and presentation          :p7, 2027-04-05, 7d
+    Report and presentation          :p7, 2027-04-05, 5d
 ```
 
 ### Roadmap Summary
 
 | Phase | Weeks | Focus Area | Key Deliverable |
 | :--- | :--- | :--- | :--- |
-| **Phase 1** | 1–4 | Setup & Sample | Sampling method and package list agreed with mentors |
+| **Phase 1** | 1–4 | Setup & Sample | Sampling method and package list agreed with mentors, and a trial collection |
 | **Phase 2** | 5–6 | Data Collection | Scorecard results and SBOMs for the sample and its dependencies |
 | **Phase 3** | 7–8 | Linking & First Answers | Data linked in GUAC, first answers to all three questions |
 | **Phase 4** | 9–12 | Analysis & Delivery | Public dataset, report, user guide and final presentation |
+
+### Staying in Touch
+*   **Weekly update:** Send the mentors a short written note on what is done, what is next and what is blocked.
+*   **BEAR meetings:** Join the working group's meetings and share progress there.
 
 ---
 
@@ -165,15 +172,17 @@ gantt
 - A working setup that anyone can repeat.
 - A short summary of earlier research and agreed definitions.
 
-#### Weeks 3–4: Agreeing the Sample
+#### Weeks 3–4: Agreeing the Sample and a Trial Run
 **Tasks:**
 - Build a candidate list with Criticality Score.
-- Test the pipeline on a few packages from each ecosystem.
+- Run a trial collection on a few packages from each ecosystem. The prototype already runs, so this can start early.
+- Use the trial to estimate how long the full collection will take.
 - Settle the sample size and method with the mentors.
 
 **Deliverables:**
 - Written sampling method.
 - Final package list.
+- Trial dataset, with a time estimate for the full collection.
 
 ### Phase 2: Data Collection
 
@@ -256,6 +265,7 @@ gantt
 ### 8.1 Collection Takes Too Long
 *   **The Risk:** Large dependency trees and GitHub rate limits slow everything down.
 *   **Mitigation:** Start with a smaller sample that covers every ecosystem, use published results first and save what has already been collected.
+*   **Fallback:** Decide at the end of week 4, using the trial collection. If the full sample will not be ready by 26 February, cut it to 25 packages per ecosystem first. If that is still too slow, move Java (Maven) to a stretch goal.
 
 ### 8.2 Too Much Missing Data
 *   **The Risk:** Gaps in scores or SBOMs make an ecosystem look safer or riskier than it is.
